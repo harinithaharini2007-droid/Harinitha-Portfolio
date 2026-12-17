@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harinitha | Python Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Harinitha<span>.</span></a>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hello, I'm <span>Harinitha</span></h1>
+            <h2>Aspiring Python Full Stack Developer</h2>
+            <p>
+                I am a B.Tech Information Technology student
+                passionate about web development and programming.
+            </p>
+            <a href="#projects" class="btn">Explore My Projects</a>
+            <a href="#contact" class="btn secondary-btn">Contact Me</a>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-card">
+            <p>
+                I am a third-year B.Tech Information Technology student.
+                I enjoy learning new technologies and creating web applications.
+                I have knowledge of HTML, CSS, JavaScript, Python and SQL.
+                My career goal is to become a Python Full Stack Developer.
+            </p>
+            <p><strong>Education:</strong> B.Tech – Information Technology</p>
+            <p><strong>College:</strong> Selvam College of Technology</p>
+            <p><strong>Strengths:</strong> Quick Learner, Hardworking, Team Player</p>
+        </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">SQL</div>
+            <div class="skill-card">Flask</div>
+            <div class="skill-card">SQLite</div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+            <div class="project-card">
+                <h3>CodeGuard</h3>
+                <p>
+                    A project management application to track tasks,
+                    bugs and project progress.
+                </p>
+                <span>HTML | CSS | JavaScript | Flask | SQLite</span>
+            </div>
+
+            <div class="project-card">
+                <h3>BookNest</h3>
+                <p>
+                    A library management application to manage books
+                    and student registration details.
+                </p>
+                <span>Python | Flask | SQLite | HTML | CSS</span>
+            </div>
+
+            <div class="project-card">
+                <h3>My Daily Task</h3>
+                <p>
+                    A simple task management application to add
+                    and manage daily activities.
+                </p>
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates" class="section skills-section">
+        <h2 class="section-title">Certificates & Internship</h2>
+
+        <div class="projects-container">
+            <div class="project-card">
+                <h3>HTML Certificate</h3>
+                <p>SoloLearn – HTML course completion.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>CSS Certificate</h3>
+                <p>SoloLearn – CSS course completion.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>JavaScript Certificate</h3>
+                <p>SoloLearn – JavaScript course completion.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Internship</h3>
+                <p>TECH VEDHU – Java Full Stack Internship.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-container">
+            <p>Have a question or want to connect? Send me a message!</p>
+
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+
+            <p id="formStatus" aria-live="polite"></p>
+
+            <div class="social-links">
+                <a href="https://github.com/harinithaharini2007-droid" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/harinitha-b-40430b423/" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© <span id="year"></span> Harinitha. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
